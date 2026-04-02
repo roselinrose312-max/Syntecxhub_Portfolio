@@ -1,0 +1,88 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:#f4f4f4;
+line-height:1.6;
+}
+
+header{
+background:#333;
+color:white;
+padding:15px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+nav a{
+color:white;
+margin:0 10px;
+text-decoration:none;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#00bcd4;
+}
+
+section{
+padding:40px;
+text-align:center;
+}
+
+h2{
+margin-bottom:15px;
+}
+
+ul{
+list-style:none;
+}
+
+ul li{
+background:#00bcd4;
+color:white;
+display:inline-block;
+padding:10px 15px;
+margin:5px;
+border-radius:5px;
+}
+
+.project-card{
+background:white;
+padding:20px;
+margin:15px auto;
+width:60%;
+border-radius:10px;
+box-shadow:0 4px 8px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.project-card:hover{
+transform:scale(1.05);
+}
+
+footer{
+background:#333;
+color:white;
+text-align:center;
+padding:10px;
+}
+
+/* Responsive Design */
+
+@media(max-width:768px){
+
+header{
+flex-direction:column;
+}
+
+.project-card{
+width:90%;
+}
+
+}
